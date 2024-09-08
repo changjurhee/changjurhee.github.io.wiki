@@ -17,6 +17,7 @@
   - **Reset**과 **Cherry-Picking**은 특정 커밋을 선택적으로 적용하거나, 필요 없는 변경 사항을 제거하여 히스토리를 관리할 때 유용합니다.
   - **Squash(커밋 압축)**는 여러 커밋을 하나로 합쳐, 작은 변경 사항들을 하나의 커밋으로 정리해 히스토리를 단순화하는 데 사용됩니다.
 - 이러한 도구와 방법들을 적절히 활용하면, 프로젝트 히스토리를 더 잘 관리하고, 협업 시 혼란을 줄일 수 있습니다.
+- https://git-school.github.io/visualizing-git/
 
 ## shorts
 - https://www.youtube.com/shorts/yEBulRlipV4
