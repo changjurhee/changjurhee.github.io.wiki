@@ -1,9 +1,6 @@
 ## prologue 
 - [😈 코딩 중 가장 무섭고 소름끼치는 순간 ㄷㄷㄷ... 😈](https://www.youtube.com/watch?v=0FjOhEJwmB8&list=WL&index=28)
 
-## feat. OpenAI
-- <img width="806" alt="image" src="https://github.com/user-attachments/assets/b3607ef7-0c23-421c-85d4-558e74f9bed1">
-
 ## Git MEME
 ### [😈 feat. git push...](https://maily.so/1step/posts/38d95c) 
 - <img width="554" alt="image" src="https://github.com/user-attachments/assets/ccc6aaae-68e7-480c-91ef-d1eb6e1b350b">
