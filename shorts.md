@@ -1,5 +1,5 @@
 ## shorts
-- https://www.youtube.com/shorts/yEBulRlipV4
+- [성의있게...](https://www.youtube.com/shorts/yEBulRlipV4)
 ## [conventions](https://velog.io/@shin6403/Git-git-커밋-컨벤션-설정하기)
 
 ```
