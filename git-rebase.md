@@ -8,4 +8,4 @@
 - 이러한 도구와 방법들을 적절히 활용하면, 프로젝트 히스토리를 더 잘 관리하고, 협업 시 혼란을 줄일 수 있습니다.
 - https://git-school.github.io/visualizing-git/
 ##
-- 
+- [git add](https://github.com/changjurhee/changjurhee.github.io/wiki/git-add) | [shorts](https://github.com/changjurhee/changjurhee.github.io/wiki/shorts)
