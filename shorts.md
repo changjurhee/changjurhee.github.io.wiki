@@ -1,6 +1,6 @@
 ## shorts
 - https://www.youtube.com/shorts/yEBulRlipV4
-## conventions
+## [conventions](https://velog.io/@shin6403/Git-git-커밋-컨벤션-설정하기)
 
 ```
 Feat: "회원 가입 기능 구현"
