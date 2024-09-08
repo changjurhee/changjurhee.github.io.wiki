@@ -7,5 +7,23 @@
   - **Squash(커밋압축)**는 여러 커밋을 하나로 합쳐, 작은 변경 사항들을 하나의 커밋으로 정리해 히스토리를 단순화하는 데 사용됩니다.
 - 이러한 도구와 방법들을 적절히 활용하면, 프로젝트 히스토리를 더 잘 관리하고, 협업 시 혼란을 줄일 수 있습니다.
 - https://git-school.github.io/visualizing-git/
+## rebase
+```
+Have fun!
+git branch
+* master
+git commit -m"A"
+git commit -m"B"
+git checkout -b test
+git commit -m"C"
+git commit -m"D"
+git checkout main
+Cannot find commit: main
+git checkout master
+git commit -m"E"
+git commit -m"F"
+git checkout test
+git rebase master
+```
 ##
 - [git add](https://github.com/changjurhee/changjurhee.github.io/wiki/git-add) | [shorts](https://github.com/changjurhee/changjurhee.github.io/wiki/shorts)
