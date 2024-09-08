@@ -5,8 +5,8 @@
 - <img width="806" alt="image" src="https://github.com/user-attachments/assets/b3607ef7-0c23-421c-85d4-558e74f9bed1">
 
 ## Git MEME
-- [feat. git push...](https://maily.so/1step/posts/38d95c) 
-  - <img width="554" alt="image" src="https://github.com/user-attachments/assets/ccc6aaae-68e7-480c-91ef-d1eb6e1b350b">
+- <img width="554" alt="image" src="https://github.com/user-attachments/assets/ccc6aaae-68e7-480c-91ef-d1eb6e1b350b">
+  - [ref. git push...](https://maily.so/1step/posts/38d95c) 
 - ![](https://res.cloudinary.com/practicaldev/image/fetch/s--NUSRQ-3J--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://i.redd.it/5iphhycu0io11.png)
 
 ## [Git Rebase vs. Merge](https://blog.nonstopio.com/navigating-git-rebase-from-confusion-to-mastery-92eff38c451e)
