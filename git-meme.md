@@ -1,5 +1,5 @@
 ## prologue 
-- ![](https://www.youtube.com/watch?v=0FjOhEJwmB8&list=WL&index=28)
+- ![?](https://www.youtube.com/watch?v=0FjOhEJwmB8&list=WL&index=28)
 
 ## feat. OpenAI
 - 
@@ -10,9 +10,8 @@
 - https://code-mark.tistory.com/4
 - https://dev.to/xenoxdev/share-a-git-meme-make-the-community-smile-fk0
   - https://res.cloudinary.com/practicaldev/image/fetch/s--NUSRQ-3J--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://i.redd.it/5iphhycu0io11.png
-- https://blog.nonstopio.com/navigating-git-rebase-from-confusion-to-mastery-92eff38c451e
 
-## Git Rebase vs. Merge
+## [Git Rebase vs. Merge](https://blog.nonstopio.com/navigating-git-rebase-from-confusion-to-mastery-92eff38c451e)
 - 
 <img width="664" alt="image" src="https://github.com/user-attachments/assets/8f032215-e364-4d26-9496-81c9e754cded">
 - Git에서 `rebase`, `merge`, `reset`과 `cherry-picking`, 그리고 커밋을 `squash`(압축)하는 것은 각기 다른 상황에서 프로젝트의 커밋 히스토리를 깔끔하고 이해하기 쉽게 유지하기 위한 도구와 방법들입니다.
