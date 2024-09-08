@@ -1,5 +1,6 @@
 ## prologue 
 - [😈 코딩 중 가장 무섭고 소름끼치는 순간 ㄷㄷㄷ... 😈](https://www.youtube.com/watch?v=0FjOhEJwmB8&list=WL&index=28)
+##
 - [epilogue](/wiki/git-epilogue) | [feat](/wiki/feat.-openAI)
 ## Git MEME
 ### [😈 feat. git push...](https://maily.so/1step/posts/38d95c) 
