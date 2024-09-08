@@ -2,8 +2,7 @@
 - https://www.youtube.com/watch?v=0FjOhEJwmB8&list=WL&index=28
 
 ## feat. OpenAI
-- 
-<img width="806" alt="image" src="https://github.com/user-attachments/assets/b3607ef7-0c23-421c-85d4-558e74f9bed1">
+- <img width="806" alt="image" src="https://github.com/user-attachments/assets/b3607ef7-0c23-421c-85d4-558e74f9bed1">
 
 ## Git MEME
 - [feat. git push...](https://maily.so/1step/posts/38d95c)
