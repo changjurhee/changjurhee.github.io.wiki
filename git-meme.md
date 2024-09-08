@@ -5,11 +5,11 @@
 - <img width="806" alt="image" src="https://github.com/user-attachments/assets/b3607ef7-0c23-421c-85d4-558e74f9bed1">
 
 ## Git MEME
+### [feat. git push...](https://maily.so/1step/posts/38d95c) 
 - <img width="554" alt="image" src="https://github.com/user-attachments/assets/ccc6aaae-68e7-480c-91ef-d1eb6e1b350b">
-  - [ref. git push...](https://maily.so/1step/posts/38d95c) 
+### git add   
 - ![](https://res.cloudinary.com/practicaldev/image/fetch/s--NUSRQ-3J--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://i.redd.it/5iphhycu0io11.png)
-
-## [Git Rebase vs. Merge](https://blog.nonstopio.com/navigating-git-rebase-from-confusion-to-mastery-92eff38c451e)
+### [Git Rebase vs. Merge](https://blog.nonstopio.com/navigating-git-rebase-from-confusion-to-mastery-92eff38c451e)
 - <img width="664" alt="image" src="https://github.com/user-attachments/assets/8f032215-e364-4d26-9496-81c9e754cded">
 - Git에서 `rebase`, `merge`, `reset`과 `cherry-picking`, 그리고 커밋을 `squash`(압축)하는 것은 각기 다른 상황에서 프로젝트의 커밋 히스토리를 깔끔하고 이해하기 쉽게 유지하기 위한 도구와 방법들입니다.
   - **Rebase**는 두 브랜치의 변경사항을 병합할 때, 새로운 커밋을 생성하지 않고 히스토리를 재정렬하여 깔끔한, 직선형 히스토리를 만듭니다.
