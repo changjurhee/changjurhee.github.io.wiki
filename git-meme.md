@@ -6,7 +6,7 @@
 <img width="806" alt="image" src="https://github.com/user-attachments/assets/b3607ef7-0c23-421c-85d4-558e74f9bed1">
 
 ## Git MEME
-- https://maily.so/1step/posts/38d95c
+- [feat. git push...](https://maily.so/1step/posts/38d95c)
 - https://code-mark.tistory.com/4
 - https://dev.to/xenoxdev/share-a-git-meme-make-the-community-smile-fk0
   - ![](https://res.cloudinary.com/practicaldev/image/fetch/s--NUSRQ-3J--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://i.redd.it/5iphhycu0io11.png)
@@ -24,4 +24,4 @@
 - https://www.youtube.com/shorts/yEBulRlipV4
 
 ## epilogue
-- youtu.be/CDeG4S-mJts
+- https://youtu.be/CDeG4S-mJts
