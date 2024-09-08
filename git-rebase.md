@@ -17,13 +17,45 @@ git commit -m"B"
 git checkout -b test
 git commit -m"C"
 git commit -m"D"
-git checkout main
-Cannot find commit: main
 git checkout master
 git commit -m"E"
 git commit -m"F"
 git checkout test
 git rebase master
+```
+## merge
+```
+Have fun!
+git branch
+* master
+git commit -m"A"
+git commit -m"B"
+git checkout -b test
+git commit -m"C"
+git commit -m"D"
+git checkout master
+git commit -m"E"
+git commit -m"F"
+git checkout test
+git merge master
+git log
+```
+## `git reset --hard origin/base-branch` and then Cherry Pick Commits
+```
+Have fun!
+git branch
+* master
+git commit -m"A"
+git commit -m"B"
+git checkout -b test
+git commit -m"C"
+git commit -m"D"
+git checkout master
+git commit -m"E"
+git commit -m"F"
+git checkout test
+git merge master
+git log
 ```
 ##
 - [git add](https://github.com/changjurhee/changjurhee.github.io/wiki/git-add) | [shorts](https://github.com/changjurhee/changjurhee.github.io/wiki/shorts)
