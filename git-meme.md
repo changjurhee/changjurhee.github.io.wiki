@@ -6,9 +6,7 @@
 
 ## Git MEME
 - [feat. git push...](https://maily.so/1step/posts/38d95c)
-- https://code-mark.tistory.com/4
-- https://dev.to/xenoxdev/share-a-git-meme-make-the-community-smile-fk0
-  - ![](https://res.cloudinary.com/practicaldev/image/fetch/s--NUSRQ-3J--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://i.redd.it/5iphhycu0io11.png)
+- ![](https://res.cloudinary.com/practicaldev/image/fetch/s--NUSRQ-3J--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://i.redd.it/5iphhycu0io11.png)
 
 ## [Git Rebase vs. Merge](https://blog.nonstopio.com/navigating-git-rebase-from-confusion-to-mastery-92eff38c451e)
 - <img width="664" alt="image" src="https://github.com/user-attachments/assets/8f032215-e364-4d26-9496-81c9e754cded">
